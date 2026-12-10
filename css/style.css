@@ -25,11 +25,10 @@
      - 영문 장식·내비: Cinzel (Regular 400 / Bold 700)
      - 한글 제목: 우아한 세리프 (GraceSerif, 페어타입 공식 임베드 CSS로 불러와요)
      - 본문·버튼: Noto Sans KR (Light 300 / Regular 400)
-     - 메가메뉴 카드 제목: Cormorant Garamond Italic */
+     - 예외: 메인 배너 HOLIDAY의 필기체 H 한 글자만 Pinyon Script */
   --f-display: 'Cinzel', serif;
   --f-kr-serif: 'GraceSerif', sans-serif;
   --f-sans: 'Noto Sans KR', sans-serif;
-  --f-italic: 'Cormorant Garamond', serif;
 
   /* 레이아웃: 1920 화면에서 좌우 240, 콘텐츠 1440 */
   --gutter: clamp(20px, 12.5vw, 240px);
@@ -208,7 +207,7 @@ p, h1, h2 { margin: 0; }
 .mega__card .frame { overflow: hidden; }
 .mega__card:hover img { transform: scale(1.03); }
 .mega__card-en { font-family: var(--f-display); font-size: 12px; letter-spacing: .24em; color: var(--c-gold); }
-.mega__card-title { font-family: var(--f-italic); font-style: italic; font-weight: 400; font-size: 26px; }
+.mega__card-title { font-family: var(--f-display); font-weight: 400; font-size: 20px; letter-spacing: .04em; }
 .mega__card-link { font-size: 13px; color: #C9B3AA; }
 
 .mega-dim {
@@ -260,8 +259,8 @@ p, h1, h2 { margin: 0; }
 /* 한 줄 배치: HAPPY + 필기체 H가 위로 솟은 HOLIDAY */
 .hero__title {
   display: flex; align-items: baseline; gap: .35em;
-  font-family: var(--f-italic);
-  font-weight: 300;
+  font-family: var(--f-display);
+  font-weight: 400;
   font-size: var(--fs);
   line-height: 1;
   letter-spacing: .02em;
@@ -292,8 +291,8 @@ p, h1, h2 { margin: 0; }
 .hero__period {
   display: flex; flex-direction: column; align-items: flex-end;
   margin-top: .3em;
-  font-family: var(--f-italic);
-  font-weight: 300;
+  font-family: var(--f-display);
+  font-weight: 400;
   font-size: clamp(13px, 1.25cqw, 24px);
   line-height: 1.2;
   letter-spacing: .05em;
