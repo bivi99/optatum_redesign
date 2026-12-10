@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OPTATUM · 옵타움 | Holiday 2026</title>
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/svg/faviconV2.png">
+  <meta name="description" content="옵타움 홀리데이 컬렉션. 스타킹 사쉐, 어드벤트 캘린더, 선물 가이드.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;1,400&family=Pinyon+Script&family=Noto+Sans+KR:wght@300;400&display=swap">
+  <link rel="stylesheet" href="https://peartype.kr/embed/grace.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <!-- ===== 공지 바 ===== -->
+  <div class="announcement">
+    <p><span class="announcement__en">HOLIDAY COLLECTION</span><span class="announcement__dot" aria-hidden="true">·</span>소중한 사람에게 선물 포장해서 보내 드려요</p>
+  </div>
+
+  <!-- ===== 헤더 + 메가메뉴 ===== -->
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <ul>
+          <li class="main-nav__item" data-mega>
+            <button class="main-nav__link" type="button" aria-expanded="false" aria-controls="mega-shop" data-mega-trigger>SHOP</button>
+          </li>
+          <li class="main-nav__item"><a class="main-nav__link is-accent" href="#gift-guide">GIFT</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="#">SCENT</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="#">STORY</a></li>
+        </ul>
+      </nav>
+
+      <a class="logo" href="/" aria-label="OPTATUM 홈">
+        <img src="assets/svg/logo.svg" alt="OPTATUM" width="206" height="36">
+      </a>
+
+      <div class="utilities">
+        <a class="utilities__lang" href="#">KR</a>
+        <a class="icon-btn" href="#" aria-label="검색">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        </a>
+        <a class="icon-btn" href="#" aria-label="내 계정">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c1.3-3.6 4.2-5.4 7.5-5.4s6.2 1.8 7.5 5.4"/></svg>
+        </a>
+        <a class="icon-btn" href="#" aria-label="장바구니, 0개">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 016 0V8"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 메가메뉴 (SHOP) -->
+    <div class="mega" id="mega-shop" hidden data-mega-panel>
+      <div class="mega__inner">
+        <div class="mega__columns">
+          <div class="mega__col">
+            <p class="mega__heading">FRAGRANCE<span>향</span></p>
+            <ul>
+              <li><a href="#">퍼퓸</a></li>
+              <li><a href="#">페이퍼 인센스</a></li>
+              <li><a href="#">디퓨저 · 캔들</a></li>
+            </ul>
+          </div>
+          <div class="mega__col">
+            <p class="mega__heading">BODY &amp; HAIR<span>바디 · 헤어</span></p>
+            <ul>
+              <li><a href="#">핸드케어</a></li>
+              <li><a href="#">바디 · 스킨케어</a></li>
+              <li><a href="#">헤어케어</a></li>
+            </ul>
+          </div>
+          <div class="mega__col">
+            <p class="mega__heading">HOME &amp; OBJETS<span>홈 · 오브제</span></p>
+            <ul>
+              <li><a href="#">필로우 미스트</a></li>
+              <li><a href="#">섬유향수</a></li>
+              <li><a href="#">차량용 방향제</a></li>
+              <li><a href="#">센티드 오브제</a></li>
+              <li><a href="#">액세서리</a></li>
+            </ul>
+          </div>
+          <div class="mega__col">
+            <p class="mega__heading">CURATED<span>추천</span></p>
+            <ul>
+              <li><a href="#">베스트셀러</a></li>
+              <li><a href="#">이달의 프로모션</a></li>
+              <li><a href="#">전체 상품 보기 →</a></li>
+            </ul>
+          </div>
+        </div>
+        <a class="mega__card" href="#stocking">
+          <span class="frame"><img src="assets/images/megamenu-stocking.jpg" alt="홀리데이 스타킹 사쉐" width="400" height="236" loading="lazy"></span>
+          <span class="mega__card-en">HOLIDAY EDITION</span>
+          <span class="mega__card-title">Stocking Sachet</span>
+          <span class="mega__card-link">시즌 한정 선물 보러 가기 →</span>
+        </a>
+      </div>
+    </div>
+    <div class="mega-dim" hidden data-mega-dim></div>
+
+    <!-- 모바일 메뉴 -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="모바일 메뉴" hidden data-mobile-nav>
+      <details>
+        <summary>SHOP</summary>
+        <p class="mobile-nav__group">FRAGRANCE · 향</p>
+        <a href="#">퍼퓸</a><a href="#">페이퍼 인센스</a><a href="#">디퓨저 · 캔들</a>
+        <p class="mobile-nav__group">BODY &amp; HAIR · 바디 · 헤어</p>
+        <a href="#">핸드케어</a><a href="#">바디 · 스킨케어</a><a href="#">헤어케어</a>
+        <p class="mobile-nav__group">HOME &amp; OBJETS · 홈 · 오브제</p>
+        <a href="#">필로우 미스트</a><a href="#">섬유향수</a><a href="#">차량용 방향제</a><a href="#">센티드 오브제</a><a href="#">액세서리</a>
+        <p class="mobile-nav__group">CURATED · 추천</p>
+        <a href="#">베스트셀러</a><a href="#">이달의 프로모션</a><a href="#">전체 상품 보기</a>
+      </details>
+      <a class="mobile-nav__top" href="#gift-guide">GIFT</a>
+      <a class="mobile-nav__top" href="#">SCENT</a>
+      <a class="mobile-nav__top" href="#">STORY</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== 메인 배너 (고정 이미지) ===== -->
+    <section class="hero" aria-label="홀리데이 메인 배너">
+      <h1 class="sr-only">OPTATUM 홀리데이 2026 기획전</h1>
+      <div class="hero__slide hero__slide--haze">
+        <img src="assets/images/hero-01-holiday.png" alt="크리스마스 트리 옆 안락의자와 옵타움 홀리데이 선물 세트" width="1942" height="809">
+        <div class="hero__headline">
+          <h2 class="hero__title">
+            <span class="hero__title-happy">Happy</span>
+            <span class="hero__title-holiday"><span class="hero__title-h">H</span>oliday</span>
+          </h2>
+          <p class="hero__period"><span class="hero__period-label">EVENT</span><span>26.10.06 ~ 26.12.27</span></p>
+        </div>
+      </div>
+      <div class="hero__actions">
+        <a class="btn btn--forest" href="#">홀리데이 컬렉션</a>
+        <a class="btn btn--glass" href="#gift-guide">선물 가이드</a>
+      </div>
+    </section>
+
+    <!-- ===== 스타킹 사쉐 ===== -->
+    <section class="feature feature--stocking" id="stocking">
+      <div class="frame feature__photo">
+        <img src="assets/images/feature-stocking.jpg" alt="니트 양말 모양의 홀리데이 스타킹 사쉐" width="880" height="518" loading="lazy">
+      </div>
+      <div class="feature__copy">
+        <p class="eyebrow eyebrow--lg">HOLIDAY STOCKING SACHET</p>
+        <h2 class="heading-kr">트리에 거는<br>작은 향 주머니</h2>
+        <p class="body">니트 양말 모양의 사쉐를 트리에, 옷장에, 가방에.<br>손잡이 달린 선물 상자에 담아 드려요.</p>
+        <a class="btn btn--cream btn--gold-line" href="#">사쉐 보러 가기</a>
+      </div>
+    </section>
+
+    <!-- ===== 어드벤트 캘린더 ===== -->
+    <section class="feature feature--advent">
+      <div class="ornament-drops" aria-hidden="true"></div>
+      <div class="feature__copy">
+        <p class="eyebrow">THE GRAND SCENT CIRCUS</p>
+        <h2 class="heading-kr">하루에 한 칸,<br>스물네 개의 향</h2>
+        <p class="body">서커스 천막을 열 듯 매일 한 칸씩 열어 보는 어드벤트 캘린더.<br>식탁 위에는 종 모양의 윈터 벨 캔들을 함께 밝혀 보세요.</p>
+        <p class="price"><span class="price__now">89,000원</span><s class="price__was">120,000원</s></p>
+        <a class="btn btn--cream" href="#">어드벤트 캘린더 보기</a>
+      </div>
+      <div class="frame frame--brass feature__photo">
+        <img src="assets/images/feature-advent.jpg" alt="더 그랜드 센트 서커스 어드벤트 캘린더" width="880" height="518" loading="lazy">
+      </div>
+    </section>
+
+    <!-- ===== 선물 가이드 ===== -->
+    <section class="gift-guide" id="gift-guide">
+      <div class="gift-guide__head">
+        <div>
+          <p class="eyebrow eyebrow--bold">GIFT GUIDE</p>
+          <h2 class="heading-kr heading-kr--sm">마음에 꼭 맞는 선물</h2>
+        </div>
+        <div class="chips" role="group" aria-label="가격대로 보기">
+          <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">전체</button>
+          <button class="chip" type="button" data-filter="0-30000" aria-pressed="false">3만원 이하</button>
+          <button class="chip" type="button" data-filter="30000-50000" aria-pressed="false">3–5만원</button>
+          <button class="chip" type="button" data-filter="50000-" aria-pressed="false">5만원 이상</button>
+        </div>
+      </div>
+
+      <ul class="product-grid" data-products>
+        <li class="product-card" data-price="35000">
+          <a href="#">
+            <div class="product-card__photo">
+              <img src="assets/images/gift-01.jpg" alt="페이퍼 인센스 &amp; 벽난로 선물세트" width="336" height="421" loading="lazy">
+            </div>
+            <p class="product-card__name">페이퍼 인센스 &amp; 벽난로 선물세트</p>
+            <p class="product-card__benefit">선물 포장 · 닥스훈트 성냥 증정</p>
+            <p class="product-card__price"><span class="discount">46%</span><span class="now">35,000원</span><s>65,000원</s></p>
+          </a>
+        </li>
+        <li class="product-card" data-price="39000">
+          <a href="#">
+            <div class="product-card__photo">
+              <img src="assets/images/gift-02.jpg" alt="캔들 &amp; 모빌 선물세트" width="336" height="421" loading="lazy">
+            </div>
+            <p class="product-card__name">캔들 &amp; 모빌 선물세트</p>
+            <p class="product-card__benefit">선물 포장 · 윈터 벨 캔들 증정</p>
+            <p class="product-card__price"><span class="discount">40%</span><span class="now">39,000원</span><s>65,000원</s></p>
+          </a>
+        </li>
+        <li class="product-card" data-price="46000">
+          <a href="#">
+            <div class="product-card__photo">
+              <img src="assets/images/gift-03.jpg" alt="퍼퓸 해피니스 부스터 30ml" width="336" height="421" loading="lazy">
+            </div>
+            <p class="product-card__name">퍼퓸 해피니스 부스터 30ml</p>
+            <p class="product-card__benefit">2ml 미니어처 · 메시지 카드 증정</p>
+            <p class="product-card__price"><span class="discount">47%</span><span class="now">46,000원</span><s>88,000원</s></p>
+          </a>
+        </li>
+        <li class="product-card" data-price="89000">
+          <a href="#">
+            <div class="product-card__photo">
+              <img src="assets/images/gift-04.jpg" alt="더 그랜드 센트 서커스 어드벤트 캘린더" width="336" height="421" loading="lazy">
+            </div>
+            <p class="product-card__name">더 그랜드 센트 서커스 어드벤트 캘린더</p>
+            <p class="product-card__benefit">선물 포장 · 쇼핑백 증정</p>
+            <p class="product-card__price"><span class="discount">25%</span><span class="now">89,000원</span><s>120,000원</s></p>
+          </a>
+        </li>
+      </ul>
+      <p class="product-empty" hidden data-products-empty>이 가격대의 선물은 준비 중이에요.</p>
+    </section>
+  </main>
+
+  <!-- ===== 푸터 ===== -->
+  <footer class="site-footer">
+    <div class="site-footer__cols">
+      <a class="site-footer__logo" href="/" aria-label="OPTATUM 홈"><img src="assets/svg/logo.svg" alt="OPTATUM" width="154" height="27"></a>
+      <div class="site-footer__col">
+        <p class="site-footer__title">CUSTOMER CARE</p>
+        <a href="tel:070-4917-3490">070-4917-3490</a>
+        <p>평일 09:00 – 18:00 · 점심 12:30 – 13:30</p>
+        <p>주말·공휴일 휴무</p>
+      </div>
+      <div class="site-footer__col">
+        <p class="site-footer__title">INFORMATION</p>
+        <a href="#">매장 안내</a>
+        <a href="#">멤버십 · 대량 문의</a>
+        <a href="#">문의하기</a>
+      </div>
+      <div class="site-footer__col">
+        <p class="site-footer__title">LEGAL</p>
+        <a href="#">이용약관</a>
+        <a href="#"><strong>개인정보처리방침</strong></a>
+        <a href="#">사업자 정보 확인</a>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p>주식회사 펀샤인 · 대표 설성문 · 사업자등록번호 623-88-00664 · 통신판매업 제2017-부산해운대-0353호<br>부산광역시 해운대구 센텀6로 21, 110</p>
+      <p>© OPTATUM</p>
+    </div>
+  </footer>
+</body>
+</html>
